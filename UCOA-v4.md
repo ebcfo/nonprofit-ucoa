@@ -1,9 +1,9 @@
 # EBCFO Unified Chart of Accounts for Nonprofits
-## Version 4.0
+## Version 4.1
 
-_Published by EBCFO · April 2026_  
+_Published by EBCFO · April 2026 (v4.0) · Updated July 2026 (v4.1)_  
 _Based on CAN/NCCS UCOA v3.0 (2002), updated for current GAAP and practice_  
-_See `CHANGES.md` for rationale behind all changes from v3.0_
+_See `CHANGES.md` for rationale behind all changes from v3.0, including the v4.1 debt accounts_
 
 ---
 
@@ -14,7 +14,7 @@ Each account entry includes:
 - **Category** — the Intacct reporting category this account maps to
 - **Normal balance** — DB (debit) or CR (credit)
 - **Form 990 reference** — current Part/Line on the 2024 Form 990
-- **Status** — Retained (unchanged from v3.0), Modified (description or category updated), or **NEW** (not in the EBCFO standard build before v4.0)
+- **Status** — Retained (unchanged from v3.0), Modified (description or category updated), **NEW** (added in v4.0), or **NEW (v4.1)** (added in v4.1)
 - **Description** — plain-language guidance on what transactions belong here
 
 **Activity coding:** Revenue and expense accounts use a suffix to indicate functional classification (e.g., `7220-100` = salaries for Program A). See the Activity Coding section at the end of this document.
@@ -388,10 +388,86 @@ Used to record cash received from donors or grantors for contributions that are 
 |---|---|
 | **Category** | Other Short-Term Liabilities |
 | **Normal Balance** | Credit |
-| **Form 990** | Part X, Line 20 |
+| **Form 990** | Part X, Line 22 |
 | **Status** | Retained |
 
 Used to record amounts borrowed from trustees, officers, or employees. These loans should be documented with formal loan agreements and disclosed as related-party transactions.
+
+---
+
+##### 2550 · Line of credit
+| | |
+|---|---|
+| **Category** | Other Short-Term Liabilities |
+| **Normal Balance** | Credit |
+| **Form 990** | Part X, Line 25 |
+| **Status** | **NEW (v4.1)** |
+
+Used to record draws on a short-term revolving credit facility. Report the full outstanding balance; disclose unused capacity in the notes to the financial statements. If any portion will not be repaid within 12 months, reclassify to account 2770.
+
+---
+
+##### 2560 · Current portion — long-term debt
+| | |
+|---|---|
+| **Category** | Other Short-Term Liabilities |
+| **Normal Balance** | Credit |
+| **Form 990** | Part X, Line 23/24 |
+| **Status** | **NEW (v4.1)** |
+
+Used to record principal payments on long-term debt (mortgages, notes) due within 12 months of the balance sheet date. Reclassify from the underlying long-term account (2730 or 2710) at each balance sheet date. This is primarily a GAAP presentation account — for Form 990 preparation, include it with the underlying obligation's line (Line 23 for secured, Line 24 for unsecured).
+
+---
+
+#### Long-Term Debt (2700)
+
+---
+
+##### 2710 · Notes payable — long-term
+| | |
+|---|---|
+| **Category** | Long-Term Liabilities |
+| **Normal Balance** | Credit |
+| **Form 990** | Part X, Line 24 |
+| **Status** | **NEW (v4.1)** |
+
+Used to record unsecured long-term notes and bonds payable to unrelated third parties (banks, lenders, bondholders). Record the full principal balance; reclassify the 12-month portion to account 2560. Disclose interest rate, maturity, and any covenants in the notes to the financial statements.
+
+---
+
+##### 2730 · Mortgages payable
+| | |
+|---|---|
+| **Category** | Long-Term Liabilities |
+| **Normal Balance** | Credit |
+| **Form 990** | Part X, Line 23 |
+| **Status** | **NEW (v4.1)** |
+
+Used to record secured long-term mortgage or deed-of-trust loans on real property. Record the outstanding principal net of the current portion (see account 2560). Interest expense on this obligation records to account 8510. Disclose collateral, interest rate, maturity schedule, and any covenants.
+
+---
+
+##### 2750 · Finance lease liabilities
+| | |
+|---|---|
+| **Category** | Long-Term Liabilities |
+| **Normal Balance** | Credit |
+| **Form 990** | Part X, Line 25 |
+| **Status** | **NEW (v4.1)** |
+
+Used to record the right-of-use liability for finance leases under ASC 842 (effective 2022 for most nonprofits) — leases that transfer substantially all risks and rewards of ownership (typically equipment, vehicles). Measure at the present value of remaining lease payments and reclassify the 12-month portion as current. Operating leases are not recorded here — they use a separate ROU asset and liability presentation.
+
+---
+
+##### 2770 · Long-term liabilities — other
+| | |
+|---|---|
+| **Category** | Long-Term Liabilities |
+| **Normal Balance** | Credit |
+| **Form 990** | Part X, Line 25 |
+| **Status** | **NEW (v4.1)** |
+
+Used to record long-term obligations not covered by the specific accounts above — deferred rent (pre-ASC 842), performance bonds, long-term deferred compensation, and other non-current liabilities. If a balance grows material, consider adding a specific account.
 
 ---
 
@@ -1554,6 +1630,12 @@ Cost pools (900–930) are used to accumulate shared costs before allocation. Al
 | 2310 | Deferred contract revenue | Liability | Retained |
 | 2410 | Conditional contributions — refundable advances | Liability | Modified |
 | 2510 | Trustee & employee loans payable | Liability | Retained |
+| 2550 | Line of credit | Liability | **NEW (v4.1)** |
+| 2560 | Current portion — long-term debt | Liability | **NEW (v4.1)** |
+| 2710 | Notes payable — long-term | Liability | **NEW (v4.1)** |
+| 2730 | Mortgages payable | Liability | **NEW (v4.1)** |
+| 2750 | Finance lease liabilities | Liability | **NEW (v4.1)** |
+| 2770 | Long-term liabilities — other | Liability | **NEW (v4.1)** |
 | 3100 | Net assets without donor restrictions | Net Assets | **NEW** |
 | 3110 | Board-designated net assets | Net Assets | **NEW** |
 | 3200 | Net assets with donor restrictions | Net Assets | **NEW** |
@@ -1637,5 +1719,5 @@ Cost pools (900–930) are used to accumulate shared costs before allocation. Al
 | 8570 | Advertising & marketing | Expense | Modified |
 | 8590 | Other expenses | Expense | Retained |
 
-**Total accounts: 107**  
-_(94 retained/modified from EBCFO v3 standard build + 13 new accounts; account 7210 retained in documentation as deprecated reference only — do not build into client COA)_
+**Total accounts: 113**  
+_(92 retained/modified from the EBCFO v3 standard build + 15 new accounts in v4.0 + 6 new debt accounts in v4.1; account 7210 retained in documentation as deprecated reference only — do not build into client COA)_

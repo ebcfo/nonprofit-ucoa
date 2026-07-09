@@ -1,6 +1,6 @@
 # Unified Chart of Accounts for Nonprofits (UCOA v4)
 
-A modernized **Unified Chart of Accounts** for 501(c)(3) organizations — 107 accounts, each with plain-language guidance on what belongs in it, current-GAAP treatment (ASU 2016-14, ASU 2018-08, ASC 842), and cross-references to the current Form 990.
+A modernized **Unified Chart of Accounts** for 501(c)(3) organizations — 113 accounts, each with plain-language guidance on what belongs in it, current-GAAP treatment (ASU 2016-14, ASU 2018-08, ASC 842), and cross-references to the current Form 990.
 
 **Browse it:** https://EBCFO.github.io/nonprofit-ucoa/ — searchable, filterable, no download needed.
 
@@ -17,6 +17,7 @@ Version 4 is a **targeted modernization, not a replacement**. The account number
 - All Form 990 cross-references updated to the current form
 - Technology accounts (8160, 8161) and special-event direct cost accounts (5910–5919) added
 - Every account description reviewed and rewritten in plain language
+- **v4.1** adds six debt accounts (2550–2770) to the standard build and fixes the 2510 Form 990 reference
 
 The full rationale for every change is in [CHANGES.md](CHANGES.md).
 
@@ -26,6 +27,8 @@ The full rationale for every change is in [CHANGES.md](CHANGES.md).
 |---|---|
 | [`UCOA-v4.md`](UCOA-v4.md) | The full standard — every account with description, category, normal balance, Form 990 reference, and status |
 | [`CHANGES.md`](CHANGES.md) | Rationale for every change from UCOA v3.0, with the accounting standards that drove each |
+| [`data/ucoa-v4.csv`](data/ucoa-v4.csv) / [`data/ucoa-v4.json`](data/ucoa-v4.json) | The account list in machine-readable form, for import into accounting systems or tooling |
+| [`docs/`](docs/) | Source for the website (GitHub Pages) |
 
 ## Using it
 

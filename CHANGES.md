@@ -1,6 +1,6 @@
 # EBCFO UCOA v4.0 — Rationale for Changes
 
-_Prepared by EBCFO · April 2026_  
+_Prepared by EBCFO · April 2026 · Updated July 2026 (v4.1)_  
 _Supersedes: CAN/NCCS Unified Chart of Accounts v3.0 (2002)_
 
 ---
@@ -30,6 +30,8 @@ EBCFO's v4.0 is not a wholesale replacement of the UCOA concept. The account num
 | Donated equipment use | One account added | Completeness |
 | Form 990 cross-references | All updated | 2008 Form 990 redesign |
 | Account descriptions | All reviewed/rewritten | Clarity & modernization |
+| **v4.1** — Debt accounts (2550–2770) | Six new accounts | Practice gap — FWSC (SIAP) |
+| **v4.1** — 2510 Form 990 fix | Bug fix (L20 → L22) | Correction |
 
 ---
 
@@ -216,3 +218,36 @@ This approach is consistent with how most nonprofit accountants actually prepare
 3. Ensure their payroll system or a compensation schedule tracks officer/director gross compensation separately for 990 prep purposes.
 
 ---
+
+## v4.1 Changes (July 2026)
+
+---
+
+## Change 9 — Debt Accounts Added to Standard Build
+
+### The gap
+
+The v4.0 standard build included only account 2510 *(Trustee & employee loans payable)* for liabilities beyond trade payables, accruals, and deferred revenue. The accounts for bank debt, mortgages, lines of credit, and long-term loans were explicitly excluded with the note "add when client carries debt." The FWSC implementation (July 2026) surfaced the practical problem: a SIAP client with a bank mortgage on land has no natural home in the standard COA, forcing an immediate deviation on day one.
+
+Because bank and institutional debt is not unusual even for small nonprofits — particularly organizations that own real property, carry a line of credit for seasonal cash flow, or have financed equipment — these accounts are promoted to the standard build in v4.1.
+
+### New accounts
+
+| Account | Name | Form 990 | Notes |
+|---|---|---|---|
+| 2550 | Line of credit | Pt X, L25 | Short-term revolving credit facility |
+| 2560 | Current portion — long-term debt | Pt X, L23/L24 | Reclassify from 2710 or 2730 at each balance sheet date |
+| 2710 | Notes payable — long-term | Pt X, L24 | Unsecured notes to unrelated third parties |
+| 2730 | Mortgages payable | Pt X, L23 | Secured mortgages on real property |
+| 2750 | Finance lease liabilities | Pt X, L25 | ASC 842 finance leases (equipment, vehicles) |
+| 2770 | Long-term liabilities — other | Pt X, L25 | Any long-term obligation not covered above |
+
+Account numbering is consistent with UCOA v3.0 (2002) to preserve cross-version comparability.
+
+### Bug fix: 2510 Form 990 cross-reference corrected
+
+Account 2510 *(Trustee & employee loans payable)* was incorrectly cross-referenced to Form 990 Part X, Line 20 *(Tax-exempt bond liabilities)*. The correct line is **Part X, Line 22** *(Loans and other payables to current and former officers, directors, trustees, key employees, highest compensated employees, and disqualified persons)*. Corrected in v4.1.
+
+### Form 990 note on current vs. long-term split
+
+The Form 990 balance sheet does not require a current/long-term split for debt — the totals for lines 23 and 24 include both current and long-term portions. Account 2560 is primarily a GAAP balance sheet presentation account (for audited financials) and does not change 990 reporting. For 990 preparation, add 2560 to the underlying line (L23 for secured/2730, L24 for unsecured/2710).
