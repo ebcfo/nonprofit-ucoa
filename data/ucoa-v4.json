@@ -828,6 +828,18 @@
   "description": "Used to record changes in the fair value of marketable securities and other investments carried at fair value. Unrealized gains are credits; losses are debits."
  },
  {
+  "account": "6830",
+  "name": "Gain (loss) on sale of assets",
+  "class": "6 · Other Revenue & Gains",
+  "group": "",
+  "type": "Revenue",
+  "category": "Gain/Loss on Sale of Assets",
+  "normal_balance": "Credit",
+  "form_990": "Part VIII, Line 7a–7d, col. (ii)",
+  "status": "New (v4.2)",
+  "description": "Used to record the gain or loss when property, equipment, or other non-inventory assets are sold or disposed of: sale proceeds less net book value (cost less accumulated depreciation). Remove the asset and its accumulated depreciation in the same entry. Unrealized changes in investment value belong in 6820, not here."
+ },
+ {
   "account": "6910",
   "name": "Release of donor restrictions — purpose/program",
   "class": "6 · Other Revenue & Gains",

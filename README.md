@@ -1,6 +1,6 @@
 # Unified Chart of Accounts for Nonprofits (UCOA v4)
 
-A modernized **Unified Chart of Accounts** for 501(c)(3) organizations — 113 accounts, each with plain-language guidance on what belongs in it, current-GAAP treatment (ASU 2016-14, ASU 2018-08, ASC 842), and cross-references to the current Form 990.
+A modernized **Unified Chart of Accounts** for 501(c)(3) organizations — 114 accounts, each with plain-language guidance on what belongs in it, current-GAAP treatment (ASU 2016-14, ASU 2018-08, ASC 842), and cross-references to the current Form 990.
 
 **Browse it:** https://EBCFO.github.io/nonprofit-ucoa/ — searchable, filterable, no download needed.
 
@@ -18,6 +18,7 @@ Version 4 is a **targeted modernization, not a replacement**. The account number
 - Technology accounts (8160, 8161) and special-event direct cost accounts (5910–5919) added
 - Every account description reviewed and rewritten in plain language
 - **v4.1** adds six debt accounts (2550–2770) to the standard build and fixes the 2510 Form 990 reference
+- **v4.2** realigns the activity code ranges to EBCFO practice (M&G 800s, fundraising 900s, cost pools 1000–1099) and adds 6830 Gain (loss) on sale of assets
 
 The full rationale for every change is in [CHANGES.md](CHANGES.md).
 

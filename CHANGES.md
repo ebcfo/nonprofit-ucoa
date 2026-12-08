@@ -1,6 +1,6 @@
 # EBCFO UCOA v4.0 — Rationale for Changes
 
-_Prepared by EBCFO · April 2026 · Updated July 2026 (v4.1)_  
+_Prepared by EBCFO · April 2026 · Updated July 2026 (v4.1) · December 2026 (v4.2)_  
 _Supersedes: CAN/NCCS Unified Chart of Accounts v3.0 (2002)_
 
 ---
@@ -32,6 +32,8 @@ EBCFO's v4.0 is not a wholesale replacement of the UCOA concept. The account num
 | Account descriptions | All reviewed/rewritten | Clarity & modernization |
 | **v4.1** — Debt accounts (2550–2770) | Six new accounts | Practice gap — FWSC (SIAP) |
 | **v4.1** — 2510 Form 990 fix | Bug fix (L20 → L22) | Correction |
+| **v4.2** — Activity codes realigned | Code ranges renumbered | EBCFO practice |
+| **v4.2** — 6830 Gain (loss) on sale of assets | One new account | Practice gap |
 
 ---
 
@@ -165,7 +167,7 @@ The simplified cross-reference approach in v4 uses **Part / Line** format (e.g.,
 
 - **Account numbering scheme** — 4-digit accounts, 1000–9999, same block assignments as v3.0
 - **The asset, liability, and most income statement accounts** — the 2002 structure holds up well for these; we retained all 94 accounts from the EBCFO standard build
-- **The activity coding framework** — program/M&G/fundraising/cost pool structure is unchanged
+- **The activity coding framework** — program/M&G/fundraising/cost pool structure is unchanged (code ranges renumbered in v4.2 — see Change 10)
 - **The Intacct category mappings** — carried forward and extended to new accounts
 
 ---
@@ -251,3 +253,52 @@ Account 2510 *(Trustee & employee loans payable)* was incorrectly cross-referenc
 ### Form 990 note on current vs. long-term split
 
 The Form 990 balance sheet does not require a current/long-term split for debt — the totals for lines 23 and 24 include both current and long-term portions. Account 2560 is primarily a GAAP balance sheet presentation account (for audited financials) and does not change 990 reporting. For 990 preparation, add 2560 to the underlying line (L23 for secured/2730, L24 for unsecured/2710).
+
+---
+
+## v4.2 Changes (December 2026)
+
+---
+
+## Change 10 — Activity Code Ranges Realigned
+
+### The gap
+
+The v4.0 activity codes carried over the v3.0 ranges (programs 100–499, management & general 510, fundraising 710, cost pools 900–930). EBCFO does not code client books that way: management & general sits in the 800s and fundraising/development in the 900s, and the published standard should match what we actually build.
+
+### New ranges
+
+| Code Range | Function | Form 990 |
+|---|---|---|
+| 100–799 | Programs — one block of 100 per program (Program 1 = 100–199, Program 2 = 200–299, and so on) | Part IX, Col. (B) |
+| 800–899 | Management & general | Part IX, Col. (C) |
+| 900–999 | Fundraising & development | Part IX, Col. (D) |
+| 1000–1099 | Cost pools (allocate and zero out before close) | Allocated |
+
+Revenue accounts can carry any code, not just program codes.
+
+### Mapping from v4.1
+
+| v4.1 code | v4.2 code |
+|---|---|
+| 100–449 (Programs A–D) | 100–499 (Programs 1–4) |
+| 450–499 (Other program services) | Next free program block |
+| 510 (Management & general) | 800–899 |
+| 710 (Fundraising) | 900–999 |
+| 900–930 (Cost pools) | 1000–1099 |
+
+Organizations already using the v4.1 codes do not need to recode history. Map old codes to new ones at the start of a fiscal year.
+
+---
+
+## Change 11 — 6830 Gain (Loss) on Sale of Assets Added
+
+### The gap
+
+The standard build had no account for a gain or loss on selling a fixed asset — the only gain/loss account was 6820 *(Unrealized gain (loss) — investments)*. A client sale of property surfaced the gap.
+
+### New account
+
+| Account | Name | Form 990 | Notes |
+|---|---|---|---|
+| 6830 | Gain (loss) on sale of assets | Pt VIII, L7a–7d, col. (ii) | Proceeds less net book value; sales of securities go in col. (i) |

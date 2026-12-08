@@ -1,9 +1,9 @@
 # EBCFO Unified Chart of Accounts for Nonprofits
-## Version 4.1
+## Version 4.2
 
-_Published by EBCFO · April 2026 (v4.0) · Updated July 2026 (v4.1)_  
+_Published by EBCFO · April 2026 (v4.0) · Updated July 2026 (v4.1) · December 2026 (v4.2)_  
 _Based on CAN/NCCS UCOA v3.0 (2002), updated for current GAAP and practice_  
-_See `CHANGES.md` for rationale behind all changes from v3.0, including the v4.1 debt accounts_
+_See `CHANGES.md` for rationale behind all changes from v3.0, including the v4.1 debt accounts and v4.2 activity codes_
 
 ---
 
@@ -14,10 +14,10 @@ Each account entry includes:
 - **Category** — the Intacct reporting category this account maps to
 - **Normal balance** — DB (debit) or CR (credit)
 - **Form 990 reference** — current Part/Line on the 2024 Form 990
-- **Status** — Retained (unchanged from v3.0), Modified (description or category updated), **NEW** (added in v4.0), or **NEW (v4.1)** (added in v4.1)
+- **Status** — Retained (unchanged from v3.0), Modified (description or category updated), **NEW** (added in v4.0), **NEW (v4.1)** (added in v4.1), or **NEW (v4.2)** (added in v4.2)
 - **Description** — plain-language guidance on what transactions belong here
 
-**Activity coding:** Revenue and expense accounts use a suffix to indicate functional classification (e.g., `7220-100` = salaries for Program A). See the Activity Coding section at the end of this document.
+**Activity coding:** Revenue and expense accounts use a suffix to indicate functional classification (e.g., `7220-100` = salaries for Program 1). See the Activity Coding section at the end of this document.
 
 **Customization:** This is the EBCFO standard build. Accounts marked as deliberately excluded are available in the COA Customization sheet for clients with specific needs. Do not add accounts to the standard build without updating this document.
 
@@ -983,6 +983,18 @@ Used to record changes in the fair value of marketable securities and other inve
 
 ---
 
+##### 6830 · Gain (loss) on sale of assets
+| | |
+|---|---|
+| **Category** | Gain/Loss on Sale of Assets |
+| **Normal Balance** | Credit |
+| **Form 990** | Part VIII, Lines 7a–7d, column (ii) Other |
+| **Status** | **NEW (v4.2)** |
+
+Used to record the gain or loss when property, equipment, or other non-inventory assets are sold or disposed of: sale proceeds less net book value (cost less accumulated depreciation). Remove the asset and its accumulated depreciation in the same entry. Unrealized changes in investment value belong in 6820, not here.
+
+---
+
 ##### 6910 · Release of donor restrictions — purpose/program
 | | |
 |---|---|
@@ -1585,18 +1597,22 @@ Activity (functional) coding is applied as a suffix to revenue and expense accou
 
 | Code Range | Function | Form 990 |
 |---|---|---|
-| 100–199 | Program department A | Part IX, Column (B) |
-| 200–299 | Program department B | Part IX, Column (B) |
-| 300–399 | Program department C | Part IX, Column (B) |
-| 400–449 | Program department D | Part IX, Column (B) |
-| 450–499 | Other program services | Part IX, Column (B) |
-| 510 | Management & general | Part IX, Column (C) |
-| 710 | Fundraising | Part IX, Column (D) |
-| 900–930 | Cost pools (for allocation) | Allocated |
+| 100–199 | Program 1 | Part IX, Column (B) |
+| 200–299 | Program 2 | Part IX, Column (B) |
+| 300–399 | Program 3 | Part IX, Column (B) |
+| 400–499 | Program 4 | Part IX, Column (B) |
+| 500–599 | Program 5 | Part IX, Column (B) |
+| 600–699 | Program 6 | Part IX, Column (B) |
+| 700–799 | Program 7 | Part IX, Column (B) |
+| 800–899 | Management & general | Part IX, Column (C) |
+| 900–999 | Fundraising & development | Part IX, Column (D) |
+| 1000–1099 | Cost pools (for allocation) | Allocated |
 
-**Example:** Account `7220-100` = Salaries & wages coded to Program A. Account `7220-510` = Salaries & wages coded to Management & General.
+**Example:** Account `7220-100` = Salaries & wages coded to Program 1. Account `7220-800` = Salaries & wages coded to Management & General.
 
-Cost pools (900–930) are used to accumulate shared costs before allocation. Allocate and zero out cost pools before period-end close.
+Each program gets its own block of 100, so sub-codes inside a block can separate projects or sites within that program. Revenue accounts can carry any code — program, management & general, or fundraising.
+
+Cost pools (1000–1099) are the only four-digit codes. They accumulate shared costs before allocation. Allocate and zero out cost pools before period-end close.
 
 ---
 
@@ -1673,6 +1689,7 @@ Cost pools (900–930) are used to accumulate shared costs before allocation. Al
 | 5912 | Special events — prizes & awards | Expense | **NEW** |
 | 5919 | Special events — other direct costs | Expense | **NEW** |
 | 6820 | Unrealized gain (loss) — investments | Revenue | Retained |
+| 6830 | Gain (loss) on sale of assets | Revenue | **NEW (v4.2)** |
 | 6910 | Release of donor restrictions — purpose | Revenue | Modified |
 | 6930 | Release of donor restrictions — time | Revenue | Modified |
 | 7010 | Contracts — program-related | Expense | Retained |
@@ -1719,5 +1736,5 @@ Cost pools (900–930) are used to accumulate shared costs before allocation. Al
 | 8570 | Advertising & marketing | Expense | Modified |
 | 8590 | Other expenses | Expense | Retained |
 
-**Total accounts: 113**  
-_(92 retained/modified from the EBCFO v3 standard build + 15 new accounts in v4.0 + 6 new debt accounts in v4.1; account 7210 retained in documentation as deprecated reference only — do not build into client COA)_
+**Total accounts: 114**  
+_(92 retained/modified from the EBCFO v3 standard build + 15 new accounts in v4.0 + 6 new debt accounts in v4.1 + 1 new account in v4.2; account 7210 retained in documentation as deprecated reference only — do not build into client COA)_
