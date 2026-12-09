@@ -1604,7 +1604,7 @@ Activity (functional) coding is applied as a suffix to revenue and expense accou
 | 500–599 | Program 5 | Part IX, Column (B) |
 | 600–699 | Program 6 | Part IX, Column (B) |
 | 700–799 | Program 7 | Part IX, Column (B) |
-| 800–899 | Management & general | Part IX, Column (C) |
+| 800–899 | Admin / management & general | Part IX, Column (C) |
 | 900–999 | Fundraising & development | Part IX, Column (D) |
 | 1000–1099 | Cost pools (for allocation) | Allocated |
 

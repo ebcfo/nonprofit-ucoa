@@ -271,7 +271,7 @@ The v4.0 activity codes carried over the v3.0 ranges (programs 100–499, manage
 | Code Range | Function | Form 990 |
 |---|---|---|
 | 100–799 | Programs — one block of 100 per program (Program 1 = 100–199, Program 2 = 200–299, and so on) | Part IX, Col. (B) |
-| 800–899 | Management & general | Part IX, Col. (C) |
+| 800–899 | Admin / management & general | Part IX, Col. (C) |
 | 900–999 | Fundraising & development | Part IX, Col. (D) |
 | 1000–1099 | Cost pools (allocate and zero out before close) | Allocated |
 
